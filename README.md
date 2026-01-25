@@ -1,12 +1,26 @@
 ## Hi, I'm Kevelin 👋
 
-I'm a **Front-end development student** in a technical high school program focused on **Systems Development**.
+I'm a **Front-end Developer in training**, focused on building clean, functional and user-friendly web interfaces.
 
-💻 Studying HTML, CSS and JavaScript  
-🎨 Interested in design, art and creative projects  
-🌱 Improving my English and coding skills  
+Currently studying **Systems Development** in a technical high school program, with hands-on experience creating real projects using **HTML, CSS and JavaScript**.
+
+💻 Front-end development with JavaScript  
+🎨 Strong interest in design, usability and visual details  
+🚀 Focused on continuous improvement and real-world projects  
+🌍 Improving my English to work with international clients  
+
+### 🛠️ Technologies
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Git & GitHub
+
+### 📌 Projects
+- **FocusFlow** – Pomodoro timer with to-do list  
+- **Lowell Pet Care** – Landing page for a veterinary clinic  
+- **Personal Finance Manager** – Expense and income tracking app  
 
 ### 📫 Contact
-- 📧 Email: Kevelincristine82@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/kevelin-cristine-santos-a02977351  
-- 🌐 GitHub:   https://github.com/Kevelincristine 
+- 📧 Email: kevelincristine82@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/kevelin-cristine-santos-a02977351  
+- 🌐 GitHub: https://github.com/Kevelincristine
