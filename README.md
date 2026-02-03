@@ -24,3 +24,4 @@ Currently studying **Systems Development** in a technical high school program, w
 - 📧 Email: kevelincristine82@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/kevelin-cristine-santos-a02977351  
 - 🌐 GitHub: https://github.com/Kevelincristine
+- 🎫 99Freelas: https://www.99freelas.com.br/user/kevelin-cristine-santos
