@@ -1,0 +1,36 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="pink" x1="90" y1="70" x2="1070" y2="300" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#FFB6D5"/><stop offset=".48" stop-color="#F06AAE"/><stop offset="1" stop-color="#B85CFF"/>
+  </linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" stroke="#F28ABD" stroke-opacity=".10" stroke-width="1"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="1200" height="360" rx="22" fill="#09070B"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<path d="M0 300H1200" stroke="#F06AAE" stroke-opacity=".28"/>
+<path d="M760 0V360M1110 0V360" stroke="#F06AAE" stroke-opacity=".12"/>
+<g stroke="url(#pink)" stroke-width="2" opacity=".75">
+  <path d="M820 86h72v35h44v-35h52"/><circle cx="1000" cy="86" r="6" fill="#F06AAE"/>
+  <path d="M785 260h80v-32h44v32h80"/><circle cx="1008" cy="260" r="6" fill="#F06AAE"/>
+  <path d="M1080 130v42h-28v32"/><circle cx="1052" cy="204" r="5" fill="#F06AAE"/>
+</g>
+<g fill="url(#pink)" filter="url(#glow)">
+  <circle cx="830" cy="86" r="5"/><circle cx="865" cy="260" r="5"/><circle cx="1090" cy="130" r="5"/>
+</g>
+<text x="76" y="76" fill="#F28ABD" font-family="monospace" font-size="17" letter-spacing="5">PORTFÓLIO • DESENVOLVIMENTO</text>
+<text x="72" y="166" fill="#FFF7FB" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">Kevelin Cristine</text>
+<text x="76" y="216" fill="url(#pink)" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600">Desenvolvimento Web</text>
+<text x="77" y="265" fill="#C9BEC7" font-family="Arial, Helvetica, sans-serif" font-size="18">Transformando ideias e problemas em soluções digitais.</text>
+<rect x="76" y="298" width="188" height="3" rx="1.5" fill="url(#pink)"/>
+<g fill="#F6A4CA" font-family="monospace" font-size="14" opacity=".9">
+  <text x="850" y="155">&lt;design /&gt;</text><text x="850" y="180">function build() {</text>
+  <text x="875" y="205">createSolution();</text><text x="850" y="230">}</text>
+</g>
+<rect x="1035" y="40" width="92" height="92" rx="18" stroke="#F28ABD" stroke-opacity=".5"/>
+<path d="M1061 72h40M1061 88h25M1061 104h33" stroke="#F28ABD" stroke-width="4" stroke-linecap="round"/>
+</svg>
