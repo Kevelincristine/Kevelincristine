@@ -178,19 +178,6 @@ Sistema web idealizado para apoiar a organização das vendas e reservas de uma 
 
 </div>
 
----
-
-<h2 align="center">GitHub activity</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kevelincristine&show_icons=true&hide_border=true&bg_color=09070B&title_color=F28ABD&icon_color=FF80B5&text_color=F5DCE8" alt="Estatísticas do GitHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevelincristine&layout=compact&hide_border=true&bg_color=09070B&title_color=F28ABD&text_color=F5DCE8" alt="Linguagens mais utilizadas">
-
-</div>
-
----
-
 <h2 align="center">Contato</h2>
 
 <p align="center">
