@@ -129,7 +129,7 @@ Estou aberta a oportunidades de aprendizado, estágio, projetos e conexões prof
 <a href="mailto:kevelincristine82@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-Enviar_email-F28ABD?style=for-the-badge&logo=gmail&logoColor=171017" alt="Gmail">
 </a>
-<a href="https://www.instagram.com/SEU_USUARIO/">
+<a href="https://www.instagram.com/kevelincristine82/">
   <img src="https://img.shields.io/badge/Instagram-Perfil_profissional-F28ABD?style=for-the-badge&logo=instagram&logoColor=171017" alt="Instagram">
 </a>
 
