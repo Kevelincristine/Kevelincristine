@@ -70,7 +70,6 @@ Atualmente, venho construindo projetos próprios e escolares para praticar o des
 
 <img src="https://img.shields.io/badge/Git-171017?style=for-the-badge&logo=git&logoColor=FF80B5">
 <img src="https://img.shields.io/badge/GitHub-171017?style=for-the-badge&logo=github&logoColor=FF80B5">
-<img src="https://img.shields.io/badge/Docker-171017?style=for-the-badge&logo=docker&logoColor=FF80B5">
 <img src="https://img.shields.io/badge/VS_Code-171017?style=for-the-badge&logo=visualstudiocode&logoColor=FF80B5">
 <img src="https://img.shields.io/badge/Vercel-171017?style=for-the-badge&logo=vercel&logoColor=FF80B5">
 <img src="https://img.shields.io/badge/Render-171017?style=for-the-badge&logo=render&logoColor=FF80B5">
